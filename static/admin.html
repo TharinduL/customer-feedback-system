@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback Admin</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="admin-page">
+  <main class="admin-shell">
+    <section id="loginView" class="login-panel">
+      <p class="eyebrow">Admin</p>
+      <h1>Feedback dashboard</h1>
+      <form id="loginForm" class="stack">
+        <label>Email <input name="email" type="email" value="admin@example.com" required></label>
+        <label>Password <input name="password" type="password" value="admin123" required></label>
+        <button type="submit">Login</button>
+      </form>
+      <div id="loginError" class="notice error hidden"></div>
+    </section>
+
+    <section id="dashboardView" class="hidden">
+      <header class="admin-header">
+        <div>
+          <p class="eyebrow">Admin</p>
+          <h1>Feedback dashboard</h1>
+          <p class="admin-subtitle">Track ratings, customer notes, and reply progress in one place.</p>
+        </div>
+        <button id="logoutBtn" class="secondary">Logout</button>
+      </header>
+
+      <section class="stats-grid" id="stats"></section>
+
+      <section class="toolbar">
+        <input id="searchInput" placeholder="Search by ticket, customer, title">
+        <select id="statusFilter">
+          <option value="">All statuses</option>
+          <option value="new">New</option>
+          <option value="in_progress">In progress</option>
+          <option value="resolved">Resolved</option>
+          <option value="closed">Closed</option>
+        </select>
+      </section>
+
+      <section id="feedbackList" class="feedback-list"></section>
+    </section>
+    <footer class="site-footer admin-footer">
+      <span>Copyright &copy; 2026</span>
+      <a href="https://tharindul.github.io/portfolio/" target="_blank" rel="noreferrer">Tharindu L</a>
+    </footer>
+  </main>
+  <script src="/static/admin.js"></script>
+</body>
+</html>

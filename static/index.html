@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Feedback</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="public-page">
+  <main class="public-shell">
+    <section class="feedback-panel public-flow">
+      <section id="landingView" class="landing-view">
+        <div class="feedback-hero">
+          <p class="eyebrow">Customer Feedback</p>
+          <h1>Your voice makes us better.</h1>
+          <p class="lead">Tap a rating and tell us how the experience felt. The next step will collect your details.</p>
+        </div>
+
+        <div class="rating-card">
+          <div class="rating-card-top">
+            <span class="pulse-dot"></span>
+            <span>Live feedback</span>
+          </div>
+          <fieldset class="rating-field">
+            <legend>Your rating</legend>
+            <div class="rating-stars" role="radiogroup" aria-label="Customer rating">
+              <button type="button" class="star-button" data-rating="1" role="radio" aria-checked="false" aria-label="1 star">&starf;</button>
+              <button type="button" class="star-button" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars">&starf;</button>
+              <button type="button" class="star-button" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars">&starf;</button>
+              <button type="button" class="star-button" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars">&starf;</button>
+              <button type="button" class="star-button" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars">&starf;</button>
+            </div>
+            <p id="ratingText" class="rating-text">Tap a star to rate us</p>
+          </fieldset>
+          <button id="continueBtn" type="button" class="primary-action">Continue</button>
+        </div>
+      </section>
+
+      <section id="detailsView" class="details-view hidden">
+        <div class="details-heading">
+          <button id="backBtn" type="button" class="back-button" aria-label="Back to rating">&lsaquo;</button>
+          <div>
+            <p class="eyebrow">Almost Done</p>
+            <h1>Share the details</h1>
+          </div>
+        </div>
+
+        <form id="feedbackForm" class="form-grid">
+          <input type="hidden" name="category" value="General">
+          <input id="ratingInput" type="hidden" name="rating" required>
+
+          <label>Name <input name="name" required minlength="2" autocomplete="name" placeholder="Your name"></label>
+          <label>Email <input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+          <label>Phone <input name="phone" autocomplete="tel" inputmode="tel" placeholder="Optional"></label>
+          <label class="wide">Title <input name="title" required minlength="4" maxlength="120" placeholder="Short summary"></label>
+          <label class="wide">Message <textarea name="message" rows="5" required minlength="10" placeholder="Tell us what happened"></textarea></label>
+          <button type="submit">Submit Feedback</button>
+        </form>
+      </section>
+
+      <div id="result" class="notice hidden"></div>
+      <footer class="site-footer">
+        <span>Copyright &copy; 2026</span>
+        <a href="https://tharindul.github.io/portfolio/" target="_blank" rel="noreferrer">Tharindu L</a>
+      </footer>
+    </section>
+  </main>
+  <script src="/static/main.js"></script>
+</body>
+</html>
